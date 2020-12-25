@@ -1,4 +1,5 @@
-问题描述
+## 问题描述
+
 在Azure Redis的官方文档中，介绍了在Windows下，如何通过redis-cli.exe连接Redis， 包含如何配置stunnel使得通过 6380，SSL方式连接到Redis Cache。引用原文内容如下：
 
 为 redis-cli.exe 启用访问权限
@@ -30,15 +31,16 @@ connect = yourcachename.redis.cache.chinacloudapi.cn:6380
 
  
 
-准备条件
-Azure Redis
-Linux VM
-redis-cli
-stunnel4
+## 准备条件
+* Azure Redis
+* Linux VM
+* redis-cli
+* stunnel4
  
 
-操作步骤
-第一步：安装Redis-cli
+### 
+## 操作步骤
+### 第一步：安装Redis-cli
 sudo apt-get update
 
 sudo apt-get install redis-tools
@@ -48,7 +50,7 @@ sudo apt-get install redis-tools
 
  
 
-第二步：安装stunnel4
+### 第二步：安装stunnel4
 因为redis-cli.exe 工具不支持 TLS(通过6380端口连接)，所以使用stunnel 来连接到Redis的6380端口. 当前使用的是第4版本的stunnel，在Linux中的安装命令如下：
 
 sudo apt-get install stunnel4
@@ -61,7 +63,7 @@ sudo apt-get install stunnel4
 redis-cli -p 6379 -a <access key> -h <yourcachename.redis.cache.chinacloudapi.cn>
  
 
-第三步：开启Stunnel服务，在VM启动时自动启动
+### 第三步：开启Stunnel服务，在VM启动时自动启动
 修改/etc/default/stunnel4配置文件，修改文件中ENABLED的值为1。使用nano编辑文件，命令为：
 
 sudo nano /etc/default/stunnel4
@@ -70,7 +72,7 @@ sudo nano /etc/default/stunnel4
 
 
 
-第四步：在stunnel中添加redis-cli的配置项
+### 第四步：在stunnel中添加redis-cli的配置项
 在Stunnel中添加redis的配置文件，使用如下命令添加文件并且在文件中配置Redis-cli的链接信息
 
 sudo nano /etc/stunnel/redis.conf
@@ -85,16 +87,16 @@ connect = yourredisname.redis.cache.chinacloudapi.cn:6380
 
 
  
-第五步：重启Stunnel服务，加载Redis配置，使用命令为
+### 第五步：重启Stunnel服务，加载Redis配置，使用命令为
 sudo systemctl restart stunnel4.service
 
-第六步：检查stunnel是否已经监听6380端口，使用命令
+### 第六步：检查stunnel是否已经监听6380端口，使用命令
 sudo netstat -plunt
 
 
  
 
-第七步：使用Redis-cli通过6380(SSL方式)连接到Redis，连接命令
+### 第七步：使用Redis-cli通过6380(SSL方式)连接到Redis，连接命令
 redis-cli -p 6380 -a <your redis access key>  
 此时，就可以看见连接成功并开始管理Redis。
 
@@ -106,10 +108,10 @@ redis-cli -p 6380 -a <your redis access key>
 
  
 
-排查连接错误
+## 排查连接错误
 在连接到Redis的时候，如果遇见连接错误，如何来检查Redis的网络情况及端口是否正常ping通。可以使用以下方式。
 
-一：使用telnet 命令，连接到Redis
+## 一：使用telnet 命令，连接到Redis
 telnet yourredisname.redis.cache.chinacloudapi.cn port
 如：
 
@@ -119,7 +121,7 @@ telnet yourredisname.redis.cache.chinacloudapi.cn port
 
  
 
-二：使用tcpping命令长ping redis服务，查看网络情况
+## 二：使用tcpping命令长ping redis服务，查看网络情况
 
 由于TCPPING命令需要在Linux中安装。命令如下：
 
@@ -155,10 +157,10 @@ seq 9: tcp response from 139.219.6.4 [open] 29.222 ms
 复制代码
  
 
-参考资料：
-使用 Redis 命令行工具进行连接: https://docs.azure.cn/zh-cn/azure-cache-for-redis/cache-how-to-redis-cli-tool#enable-access-for-redis-cliexe
+## 参考资料：
+**使用 Redis 命令行工具进行连接: **https://docs.azure.cn/zh-cn/azure-cache-for-redis/cache-how-to-redis-cli-tool#enable-access-for-redis-cliexe
 
 
-Connect to Azure Cache for Redis using SSL Port 6380 from Linux VM: https://techcommunity.microsoft.com/t5/azure-paas-blog/connect-to-azure-cache-for-redis-using-ssl-port-6380-from-linux/ba-p/1186109
+**Connect to Azure Cache for Redis using SSL Port 6380 from Linux VM:** https://techcommunity.microsoft.com/t5/azure-paas-blog/connect-to-azure-cache-for-redis-using-ssl-port-6380-from-linux/ba-p/1186109
 
-How to install tcpping on Linux : https://gist.github.com/cnDelbert/5fb06ccf10c19dbce3a7
+**How to install tcpping on Linux:** https://gist.github.com/cnDelbert/5fb06ccf10c19dbce3a7

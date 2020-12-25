@@ -51,7 +51,8 @@ using (HttpClient httpClient = new HttpClient())
 代码说明：https://docs.microsoft.com/en-us/dotnet/api/system.net.http.httpclient?view=netcore-3.1
 
 ## 四：Java
-复制代码
+
+```
 pom.xml
 
 <dependency>
@@ -59,10 +60,11 @@ pom.xml
 　　<artifactId>httpclient</artifactId>
 　　<version>4.5.10</version>
 </dependency>
-复制代码
+```
+
+```
 GET/POST
 
-复制代码
 import org.apache.http.Header;
 import org.apache.http.HttpEntity;
 import org.apache.http.HttpHeaders;
@@ -147,7 +149,8 @@ public class HttpClientExample {
         }
     }
 }
-复制代码
+```
+
 代码说明：http://hc.apache.org/httpcomponents-client-ga/httpclient/apidocs/org/apache/http/client/methods/HttpGet.html
 
  
@@ -198,7 +201,7 @@ curl_close($curl);
 代码说明： https://weichie.com/blog/curl-api-calls-with-php/
 
 ## 七：JavaScript
-复制代码
+```
 var request = new XMLHttpRequest()
 
 request.open('GET', 'https://ghibliapi.herokuapp.com/films', true)
@@ -216,7 +219,8 @@ request.onload = function () {
 }
 
 request.send()
-复制代码
+```
+
 代码说明：https://www.taniarascia.com/how-to-connect-to-an-api-with-javascript/
 
 ## 八：jQuery.ajax()

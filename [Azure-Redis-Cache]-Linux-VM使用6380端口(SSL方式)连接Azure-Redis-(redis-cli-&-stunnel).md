@@ -18,7 +18,7 @@
 `sudo apt-get install redis-tools`
 
 注：redis-tools 中包含了redis-cli工具及其他reids工具
-
+![](https://img2020.cnblogs.com/blog/2127802/202012/2127802-20201225113334567-1878808868.png)
 
 
  
@@ -27,7 +27,7 @@
 因为redis-cli.exe 工具不支持 TLS(通过6380端口连接)，所以使用stunnel 来连接到Redis的6380端口. 当前使用的是第4版本的stunnel，在Linux中的安装命令如下：
 
 `sudo apt-get install stunnel4`
-
+![](https://img2020.cnblogs.com/blog/2127802/202012/2127802-20201225114023264-343228315.png)
 
 注意：
 
@@ -42,7 +42,7 @@
 `sudo nano /etc/default/stunnel4`
 
 通过键盘方向键移动到下图箭头处，修改ENABLED为1后，使用CRTL + X后，输入Y，来保存当前的修改。然后回车回到Linux命令窗口。
-
+![](https://img2020.cnblogs.com/blog/2127802/202012/2127802-20201225114754097-233421654.png)
 
 
 
@@ -62,7 +62,7 @@
 `connect = yourredisname.redis.cache.chinacloudapi.cn:6380`
 
 使用CTRL + X， 输入Y，回车保存
-
+![](https://img2020.cnblogs.com/blog/2127802/202012/2127802-20201225120032556-1304647938.png)
 
  
 ### 第五步：重启Stunnel服务，加载Redis配置，使用命令为
@@ -72,14 +72,14 @@
 ### 第六步：检查stunnel是否已经监听6380端口，使用命令
 `sudo netstat -plunt`
 
-
+![](https://img2020.cnblogs.com/blog/2127802/202012/2127802-20201225120340528-505985123.png)
  
 
 ### 第七步：使用Redis-cli通过6380(SSL方式)连接到Redis，连接命令
 `redis-cli -p 6380 -a <your redis access key>  `
 
 此时，就可以看见连接成功并开始管理Redis。
-
+![](https://img2020.cnblogs.com/blog/2127802/202012/2127802-20201225121352871-793167382.gif)
 
 
  
@@ -96,11 +96,8 @@
 
 如：
 
+![](https://img2020.cnblogs.com/blog/2127802/202012/2127802-20201225143034180-394791763.png)
 
-
- 
-
- 
 
 ## 二：使用tcpping命令长ping redis服务，查看网络情况
 

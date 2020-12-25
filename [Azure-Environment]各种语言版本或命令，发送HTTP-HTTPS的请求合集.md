@@ -3,16 +3,17 @@
 写代码的过程中，时常遇见要通过代码请求其他HTTP,HTTPS的情况，以下是收集各种语言的请求发送，需要使用的代码或命令
 
 ## 一：PowerShell
-Invoke-WebRequest https://docs.azure.cn/zh-cn/
+`Invoke-WebRequest https://docs.azure.cn/zh-cn/`
 
 命令说明：https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/invoke-webrequest?view=powershell-7
 
 ## 二：curl
-curl https://docs.azure.cn/zh-cn/
+`curl https://docs.azure.cn/zh-cn/`
+
 命令说明：https://curl.haxx.se/docs/httpscripting.html
 
 ## 三：C#
-复制代码
+```
 //添加Http的引用
 using System.Net.Http;
 
@@ -45,7 +46,8 @@ using (HttpClient httpClient = new HttpClient())
 　　　　//responseContent
 　　}
 }
-复制代码
+```
+
 代码说明：https://docs.microsoft.com/en-us/dotnet/api/system.net.http.httpclient?view=netcore-3.1
 
 ## 四：Java
@@ -151,15 +153,18 @@ public class HttpClientExample {
  
 
 ## 五：Python
+```
 import requests
 
 x = requests.get('https://docs.azure.cn/zh-cn/')
 
 print(x.text)
+```
+
 代码说明：https://www.w3schools.com/python/module_requests.asp
 
 ## 六：PHP
-复制代码
+```
 //Additionally consider two more PHP functions that can be coded in a single line.
 
 $data = file_get_contents ($my_url);
@@ -167,10 +172,11 @@ $data = file_get_contents ($my_url);
 //This will return the raw data stream from the URL.
 
 $xml = simple_load_file($my_url);
-复制代码
-curl in PHP
+```
 
-复制代码
+**curl in PHP**
+
+```
 // create & initialize a curl session
 $curl = curl_init();
 
@@ -187,7 +193,8 @@ $output = curl_exec($curl);
 // close curl resource to free up system resources
 // (deletes the variable made by curl_init)
 curl_close($curl);
-复制代码
+```
+
 代码说明： https://weichie.com/blog/curl-api-calls-with-php/
 
 ## 七：JavaScript
@@ -213,7 +220,7 @@ request.send()
 代码说明：https://www.taniarascia.com/how-to-connect-to-an-api-with-javascript/
 
 ## 八：jQuery.ajax()
-复制代码
+```
 var menuId = $( "ul.nav" ).first().attr( "id" );
 var request = $.ajax({
   url: "script.php",
@@ -229,16 +236,20 @@ request.done(function( msg ) {
 request.fail(function( jqXHR, textStatus ) {
   alert( "Request failed: " + textStatus );
 });
-复制代码
+```
 代码说明： https://api.jquery.com/jquery.ajax/
 
 ## 九：Go
+```
 resp, err := http.Get("http://example.com/")
 ...
 resp, err := http.Post("http://example.com/upload", "image/jpeg", &buf)
 ...
 resp, err := http.PostForm("http://example.com/form",
     url.Values{"key": {"Value"}, "id": {"123"}})
+
+```
+
 代码说明：https://golang.org/pkg/net/http/
 
  

@@ -1,14 +1,14 @@
 在C#中解析JSON的一些历史代码记录，分别记录针对各种情况的解析方式。
 
-# ## DLL的引用
+## DLL的引用
 ```
 using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
 ```
 需要使用的类型
-```
-## JArray：对应JSON字符串中的[]数组表示
 
+## JArray：对应JSON字符串中的[]数组表示
+```
 JArray x = JArray.Parse(jsonresult);
 
 x[0].ToString()

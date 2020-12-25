@@ -1,6 +1,7 @@
 ## 问题描述
 
-在Azure Redis的官方文档中，介绍了在Windows下，如何通过redis-cli.exe连接Redis， 包含如何配置stunnel使得通过 6380，SSL方式连接到Redis Cache。本文面临的情况为：** 使用Linux VM 如何连接到Azure Redis， 通过SSL方式(6380)或非SSL方式(6379)**
+在Azure Redis的官方文档中，介绍了在Windows下，如何通过redis-cli.exe连接Redis， 包含如何配置stunnel使得通过 6380，SSL方式连接到Redis Cache。本文面临的情况为
+### 使用Linux VM 如何连接到Azure Redis， 通过SSL方式(6380)或非SSL方式(6379)
 
 
 ## 准备条件

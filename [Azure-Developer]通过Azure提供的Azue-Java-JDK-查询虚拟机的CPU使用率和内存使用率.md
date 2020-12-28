@@ -115,7 +115,7 @@ catch (Exception e)
 
 ## 附录一：查看Azure REST API的方法：
 
-
+![https://img2020.cnblogs.com/blog/2127802/202012/2127802-20201212171447377-1410699995.gif](https://img2020.cnblogs.com/blog/2127802/202012/2127802-20201212171447377-1410699995.gif)
 
  
 

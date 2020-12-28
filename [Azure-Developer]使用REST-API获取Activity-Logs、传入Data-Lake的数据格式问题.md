@@ -5,47 +5,30 @@ GET https://management.chinacloudapi.cn/subscriptions/{subscriptionId}/providers
 ```
 > 注：management.chinacloudapi.cn为中国区Azure的管理终结点，management.azure.com为全球Azure的管理终结点
 
-URI Parameters 
-Name	Description
-$filter
-Reduces the set of data collected.
-This argument is required and it also requires at least the start date/time.
 
+### $filter
+Reduces the set of data collected.This argument is required and it also requires at least the start date/time.
+> The $filter argument is very restricted and allows only the following patterns.
+> - List events for a resource group:
+> $filter=eventTimestamp ge '2014-07-16T04:36:37.6407898Z' and eventTimestamp le '2014-07-20T04:36:37.6407898Z' and resourceGroupName eq 'resourceGroupName'.
+> - List events for resource:
+> $filter=eventTimestamp ge '2014-07-16T04:36:37.6407898Z' and eventTimestamp le '2014-07-20T04:36:37.6407898Z' and resourceUri eq 'resourceURI'.
+> - List events for a subscription in a time range:
+> $filter=eventTimestamp ge '2014-07-16T04:36:37.6407898Z' and eventTimestamp le '2014-07-20T04:36:37.6407898Z'.
+> - List events for a resource provider:
+> $filter=eventTimestamp ge '2014-07-16T04:36:37.6407898Z' and eventTimestamp le '2014-07-20T04:36:37.6407898Z' and resourceProvider eq 'resourceProviderName'.
+> - List events for a correlation Id:
+> $filter=eventTimestamp ge '2014-07-16T04:36:37.6407898Z' and eventTimestamp le '2014-07-20T04:36:37.6407898Z' and correlationId eq 'correlationID'.
+> NOTE: No other syntax is allowed.
 
-The $filter argument is very restricted and allows only the following patterns.
-- List events for a resource group:
+### $select
+Used to fetch events with only the given properties.The $select argument is a comma separated list of property names to be returned.
 
-$filter=eventTimestamp ge '2014-07-16T04:36:37.6407898Z' and eventTimestamp le '2014-07-20T04:36:37.6407898Z' and resourceGroupName eq 'resourceGroupName'.
-- List events for resource:
-
-$filter=eventTimestamp ge '2014-07-16T04:36:37.6407898Z' and eventTimestamp le '2014-07-20T04:36:37.6407898Z' and resourceUri eq 'resourceURI'.
-- List events for a subscription in a time range:
-
-$filter=eventTimestamp ge '2014-07-16T04:36:37.6407898Z' and eventTimestamp le '2014-07-20T04:36:37.6407898Z'.
-- List events for a resource provider:
-
-$filter=eventTimestamp ge '2014-07-16T04:36:37.6407898Z' and eventTimestamp le '2014-07-20T04:36:37.6407898Z' and resourceProvider eq 'resourceProviderName'.
-- List events for a correlation Id:
-
-$filter=eventTimestamp ge '2014-07-16T04:36:37.6407898Z' and eventTimestamp le '2014-07-20T04:36:37.6407898Z' and correlationId eq 'correlationID'.
-
-NOTE: No other syntax is allowed.
-
-$select
-Used to fetch events with only the given properties.
-The $select argument is a comma separated list of property names to be returned.
-
-Possible values are: 
-
-authorization, claims, correlationId, description, eventDataId, 
-
-eventName, eventTimestamp, httpRequest, level, operationId, 
-
-operationName, properties, resourceGroupName, resourceProviderName, 
-
-resourceId, status, submissionTimestamp, subStatus, subscriptionId
-
-在Filter和select可以配置的每一项说明,请查看文末的附录一。
+> Possible values are: 
+> authorization, claims, correlationId, description, eventDataId, 
+> eventName, eventTimestamp, httpRequest, level, operationId, 
+> operationName, properties, resourceGroupName, resourceProviderName, 
+> resourceId, status, submissionTimestamp, subStatus, subscriptionId
 
  
 

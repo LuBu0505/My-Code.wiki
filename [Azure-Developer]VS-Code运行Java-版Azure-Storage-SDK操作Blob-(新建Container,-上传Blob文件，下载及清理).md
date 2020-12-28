@@ -14,7 +14,7 @@
 
 ## 1）创建blob-quickstart-v12项目
 
-
+![https://img2020.cnblogs.com/blog/2127802/202012/2127802-20201209172120685-145308739.gif](https://img2020.cnblogs.com/blog/2127802/202012/2127802-20201209172120685-145308739.gif)
 
 跳转到blob-quickstart-v12目录，并在目录中创建一个data目录，用于在接下来的代码中创建本地文件及下载bolb中的文件
 
@@ -61,13 +61,9 @@ public class App
 
 ## 4）添加Stroage Account的连接字符串
 
+![https://img2020.cnblogs.com/blog/2127802/202012/2127802-20201209172943530-67289104.png](https://img2020.cnblogs.com/blog/2127802/202012/2127802-20201209172943530-67289104.png)
 
-
- 
-
- 
-
- 
+  
 
 ## 5）创建blobServiceClient对象，同时调用createBlobContainer方法创建容器
 
@@ -146,10 +142,8 @@ public class App
 
 ## 10） 在VS Code中调试或执行，右键选择Run/Debug
 
-
-
+![https://img2020.cnblogs.com/blog/2127802/202012/2127802-20201209174609531-699288874.gif](https://img2020.cnblogs.com/blog/2127802/202012/2127802-20201209174609531-699288874.gif)
  
-
 ### 全部代码
 **App.java文件**
 

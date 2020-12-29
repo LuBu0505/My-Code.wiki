@@ -6,6 +6,7 @@
 # 连接中国区Azure的方法：
 
 1) 使用VS Code, 在安装好Azure Account插件后，进入Setting -> 输入“Azure Configuration”过滤，在Extensions中选择Azure Configuration，在Azure Cloud一栏中选择“AzureChina”。即可。
+
 ![https://img2020.cnblogs.com/blog/2127802/202008/2127802-20200825213100622-2115583280.png](https://img2020.cnblogs.com/blog/2127802/202008/2127802-20200825213100622-2115583280.png)
 
 

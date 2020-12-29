@@ -23,11 +23,13 @@
 安装az模块：
 
 `Install-Module -Name Az -AllowClobber -Scope CurrentUser`
+
 登录命令
 
 `az cloud set --name AzureChinaCloud`
 
 `az login -u xxxx@xxxx.partner.onmschina.cn -p xxxxxxxx`
+
 或者是
 
 `Connect-AzAccount -Environment AzureChinaCloud`

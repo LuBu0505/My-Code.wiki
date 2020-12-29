@@ -4,7 +4,7 @@
 > ERROR: Could not install packages due to an EnvironmentError: [Errno 2] No such file or directory: 'C:\\Users\\myaccount\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.8_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python38\\site-packages\\azure\\eventhub\\extensions\\checkpointstoreblobaio\\_vendor\\storage\\blob\\_generated\\aio\\operations_async\\_append_blob_operations_async.py'
 
 # 问题原因
-因为Python Page模块文件的文件路径太长，如果超过了260个字符这文件不能被创建成功。所以需要解决Windows中对长文件名的限制问题。通过修改注册表中 HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem 的LongPathsEnabled 值由0改为1
+因为Python Page模块文件的文件路径太长，如果超过了260个字符这文件不能被创建成功。所以需要解决Windows中对长文件名的限制问题。通过修改注册表中 **HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem** 的**LongPathsEnabled **值由0改为1
 
 # 解决办法
 ## 1） 打开 registry editor

@@ -5,12 +5,15 @@ When func.exe is run from VS, it suggests "For detailed output, run func with --
 
 ### 日志输出对比：
 **开启前日志**	
+```
 > Hosting environment: Production
 > Content root path: /home/pont/projects/fibre-collective/packages/certification
 > Now listening on: http://0.0.0.0:7071
 > Application started. Press Ctrl+C to shut down.
 > Value cannot be null. (Parameter 'provider')
+```
 **开启后日志**
+```
 > Azure Functions Core Tools (3.0.2358 Commit hash: d6d66f19ea30fda5fbfe068fc22bc126f0a74168)
 > Function Runtime Version: 3.0.13159.0
 > [5/19/2020 12:09:26 PM] FUNCTIONS_WORKER_RUNTIME set to node. Skipping WorkerConfig for language:python
@@ -55,7 +58,7 @@ When func.exe is run from VS, it suggests "For detailed output, run func with --
 > Application is shutting down...
 > [5/19/2020 12:11:45 PM] Stopping host...
 > [5/19/2020 12:11:45 PM] Host shutdown completed.
- 
+ ```
 
 # 开启方式
 ## 方式一：在VS Code中修改.vscode\launch.json文件中的启动命令

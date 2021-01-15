@@ -13,6 +13,7 @@
 1. [使用Postman获取Azure AD中注册应用程序的授权Token，及为Azure REST API设置Authorization](https://github.com/LuBu0505/My-Code/wiki/%5BAzure-Developer%5D%E4%BD%BF%E7%94%A8Postman%E8%8E%B7%E5%8F%96Azure-AD%E4%B8%AD%E6%B3%A8%E5%86%8C%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F%E7%9A%84%E6%8E%88%E6%9D%83Token%EF%BC%8C%E5%8F%8A%E4%B8%BAAzure-REST-API%E8%AE%BE%E7%BD%AEAuthorization)
 
 **[Azure App Service]**
+1. [开启Azure Function输出详细Debug日志 ( verbose)](https://github.com/LuBu0505/My-Code/wiki/%5BAzure-Function%5D%E5%BC%80%E5%90%AFAzure-Function%E8%BE%93%E5%87%BA%E8%AF%A6%E7%BB%86Debug%E6%97%A5%E5%BF%97-(---verbose))
 
 **[Azure Cloud Service]**
 

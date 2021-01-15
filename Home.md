@@ -10,6 +10,7 @@
 1. [在Azure Storage Account的两个Blob可以同步吗？可以跨订阅拷贝吗？](https://github.com/LuBu0505/My-Code/wiki/%5BAzure-Developer%5D%E5%9C%A8Azure-Storage-Account%E7%9A%84%E4%B8%A4%E4%B8%AABlob%E5%8F%AF%E4%BB%A5%E5%90%8C%E6%AD%A5%E5%90%97%EF%BC%9F%E5%8F%AF%E4%BB%A5%E8%B7%A8%E8%AE%A2%E9%98%85%E6%8B%B7%E8%B4%9D%E5%90%97%EF%BC%9F)
 1. [使用REST API获取Activity Logs、传入Data Lake的数据格式问题](https://github.com/LuBu0505/My-Code/wiki/%5BAzure-Developer%5D%E4%BD%BF%E7%94%A8REST-API%E8%8E%B7%E5%8F%96Activity-Logs%E3%80%81%E4%BC%A0%E5%85%A5Data-Lake%E7%9A%84%E6%95%B0%E6%8D%AE%E6%A0%BC%E5%BC%8F%E9%97%AE%E9%A2%98)
 1. [VS Code运行Java 版Azure Storage SDK操作Blob (新建Container, 上传Blob文件，下载及清理)](https://github.com/LuBu0505/My-Code/wiki/%5BAzure-Developer%5DVS-Code%E8%BF%90%E8%A1%8CJava-%E7%89%88Azure-Storage-SDK%E6%93%8D%E4%BD%9CBlob-(%E6%96%B0%E5%BB%BAContainer,-%E4%B8%8A%E4%BC%A0Blob%E6%96%87%E4%BB%B6%EF%BC%8C%E4%B8%8B%E8%BD%BD%E5%8F%8A%E6%B8%85%E7%90%86))
+1. [使用Postman获取Azure AD中注册应用程序的授权Token，及为Azure REST API设置Authorization](https://github.com/LuBu0505/My-Code/wiki/%5BAzure-Developer%5D%E4%BD%BF%E7%94%A8Postman%E8%8E%B7%E5%8F%96Azure-AD%E4%B8%AD%E6%B3%A8%E5%86%8C%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F%E7%9A%84%E6%8E%88%E6%9D%83Token%EF%BC%8C%E5%8F%8A%E4%B8%BAAzure-REST-API%E8%AE%BE%E7%BD%AEAuthorization)
 
 [Azure App Service]
 

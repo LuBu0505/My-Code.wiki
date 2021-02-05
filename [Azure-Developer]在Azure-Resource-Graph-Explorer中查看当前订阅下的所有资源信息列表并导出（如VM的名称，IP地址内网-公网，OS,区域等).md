@@ -92,7 +92,7 @@ resources
 
 ### 参考资料
 Kusto查询语句示例：https://docs.microsoft.com/zh-cn/azure/data-explorer/kusto/query/samples?pivots=azuredataexplorer
-
+![https://img2020.cnblogs.com/blog/2127802/202101/2127802-20210128231853078-222233797.png](https://img2020.cnblogs.com/blog/2127802/202101/2127802-20210128231853078-222233797.png)
 
 
  

@@ -18,6 +18,7 @@
 
 **[Azure App Service]**
 1. [开启Azure Function输出详细Debug日志 ( verbose)](https://github.com/LuBu0505/My-Code/wiki/%5BAzure-Function%5D%E5%BC%80%E5%90%AFAzure-Function%E8%BE%93%E5%87%BA%E8%AF%A6%E7%BB%86Debug%E6%97%A5%E5%BF%97-(---verbose))
+1. [App Service站点Header头中的中文信息显示乱码？当下载文件时，文件名也是乱码？](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%BA%94%E7%94%A8%E6%9C%8D%E5%8A%A1%E3%80%91App-Service%E7%AB%99%E7%82%B9Header%E5%A4%B4%E4%B8%AD%E7%9A%84%E4%B8%AD%E6%96%87%E4%BF%A1%E6%81%AF%E6%98%BE%E7%A4%BA%E4%B9%B1%E7%A0%81%EF%BC%9F%E5%BD%93%E4%B8%8B%E8%BD%BD%E6%96%87%E4%BB%B6%E6%97%B6%EF%BC%8C%E6%96%87%E4%BB%B6%E5%90%8D%E4%B9%9F%E6%98%AF%E4%B9%B1%E7%A0%81%EF%BC%9F)
 
 **[Azure Cloud Service]**
 

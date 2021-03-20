@@ -30,3 +30,6 @@
 
 **[Azure Redis Cache]** 
 1. [Linux VM使用6380端口(SSL方式)连接Azure Redis (redis cli & stunnel)](https://github.com/LuBu0505/My-Code/wiki/%5BAzure-Redis-Cache%5D-Linux-VM%E4%BD%BF%E7%94%A86380%E7%AB%AF%E5%8F%A3(SSL%E6%96%B9%E5%BC%8F)%E8%BF%9E%E6%8E%A5Azure-Redis-(redis-cli-&-stunnel))
+
+**[Azure Application Insights]**
+1. [【Azure 应用程序见解】 Application Insights 对App Service的支持问题 仅自己可见](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F%E8%A7%81%E8%A7%A3%E3%80%91-Application-Insights-%E5%AF%B9App-Service%E7%9A%84%E6%94%AF%E6%8C%81%E9%97%AE%E9%A2%98-%E4%BB%85%E8%87%AA%E5%B7%B1%E5%8F%AF%E8%A7%81)

@@ -5,6 +5,7 @@ Azure Event Hub(Azure事件中心) 是大数据流式处理平台和事件引入
 * **事件接收者**：从事件中心读取事件数据的所有实体。 所有事件中心使用者通过 AMQP 1.0 会话进行连接。 事件中心服务在事件变得可用时通过会话来提供事件。 所有 Kafka 使用者都通过 Kafka 协议 1.0 及更高版本进行连接。
 下图显示了事件中心流处理体系结构：
 ![https://github.com/LuBu0505/My-Code/blob/main/wiki_pic/Producer%20Consumer.png?raw=true](https://github.com/LuBu0505/My-Code/blob/main/wiki_pic/Producer%20Consumer.png?raw=true)
+
 _(其他组件说明：https://docs.azure.cn/zh-cn/event-hubs/event-hubs-about#key-architecture-components)_
 
  
@@ -33,17 +34,18 @@ _(其他组件说明：https://docs.azure.cn/zh-cn/event-hubs/event-hubs-about#k
 ![https://github.com/LuBu0505/My-Code/blob/main/wiki_pic/code%203.png?raw=true](https://github.com/LuBu0505/My-Code/blob/main/wiki_pic/code%203.png?raw=true)
 
 4) 根据测试中输出的日志，得出5点结论
-1：在2021-03-23 15:17:37.505时候，Connection连接建立成功，由于线程睡眠，所以在2021-03-23 15:18:37.463  （60秒后）Connection关闭，理由是( errorDescription[The connection was inactive for more than the allowed 60000 milliseconds and is closed by container 'LinkTracker')
+
+**1：在2021-03-23 15:17:37.505时候，Connection连接建立成功，由于线程睡眠，所以在2021-03-23 15:18:37.463  （60秒后）Connection关闭，理由是( errorDescription[The connection was inactive for more than the allowed 60000 milliseconds and is closed by container 'LinkTracker')**
 ```
 2021-03-23 15:17:37.505  INFO 104016 --- [pool-1-thread-1] c.m.a.eventhubs.impl.ConnectionHandler   : onConnectionRemoteOpen: hostname[lbtesteh.servicebus.chinacloudapi.cn:5671], remoteContainer[cc19381675a649259fafb0c0d7faebe0_G18]
 2021-03-23T07:17:37.538384400Z: Start to sleep ... waiting the connection idle timeout
 2021-03-23 15:18:37.463  INFO 104016 --- [pool-1-thread-1] c.m.a.eventhubs.impl.ConnectionHandler   : onConnectionRemoteClose: hostname[lbtesteh.servicebus.chinacloudapi.cn:5671], errorCondition[amqp:connection:forced], errorDescription[The connection was inactive for more than the allowed 60000 milliseconds and is closed by container 'LinkTracker'. TrackingId:cc19381675a649259fafb0c0d7faebe0_G18, SystemTracker:gateway7, Timestamp:2021-03-23T07:18:37]
 ```
-2：当线程睡眠结束，在2021-03-23T15:18:42.559930300开始发送消息
+**2：当线程睡眠结束，在2021-03-23T15:18:42.559930300开始发送消息**
 
-3：EventHubClient马上开始重新创建 Connection， Session，Link。耗时近2秒（从2021-03-23 15:18:42.578到2021-03-23 15:18:44.592）
+**3：EventHubClient马上开始重新创建 Connection， Session，Link。耗时近2秒（从2021-03-23 15:18:42.578到2021-03-23 15:18:44.592）**
 
-4：重建连接后第一条消息发送成功在2021-03-23T15:18:44.829493900
+**4：重建连接后第一条消息发送成功在2021-03-23T15:18:44.829493900**
 
 ```
 2021-03-23T07:18:42.538152400Z: End to sleep ...
@@ -66,7 +68,7 @@ Start: Send message 0 !2021-03-23T15:18:42.559930300
 2021-03-23 15:18:44.592  INFO 104016 --- [pool-1-thread-1] c.m.azure.eventhubs.impl.MessageSender   : onOpenComplete - clientId[EventHubClientImplb2e9d6-InternalSender], sendPath[receivemessage], linkName[37adea_077_G20_1616483924421]
 Completed: Send message 0 !2021-03-23T15:18:44.829493900
 ```
-5：第二条，第N条发送的时间就非常的短暂，在300毫秒左右。
+**5：第二条，第N条发送的时间就非常的短暂，在300毫秒左右。**
 
 ```
 Completed: Send message 0 !2021-03-23T15:18:44.829493900

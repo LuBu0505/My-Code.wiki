@@ -4,6 +4,7 @@ Azure Event Hub(Azure事件中心) 是大数据流式处理平台和事件引入
 * **事件生成者**：向事件中心发送数据的所有实体。 事件发布者可以使用 HTTPS、AMQP 1.0 或 Apache Kafka（1.0 和更高版本）发布事件。
 * **事件接收者**：从事件中心读取事件数据的所有实体。 所有事件中心使用者通过 AMQP 1.0 会话进行连接。 事件中心服务在事件变得可用时通过会话来提供事件。 所有 Kafka 使用者都通过 Kafka 协议 1.0 及更高版本进行连接。
 下图显示了事件中心流处理体系结构：
+
 ![https://github.com/LuBu0505/My-Code/blob/main/wiki_pic/Producer%20Consumer.png?raw=true](https://github.com/LuBu0505/My-Code/blob/main/wiki_pic/Producer%20Consumer.png?raw=true)
 
 _(其他组件说明：https://docs.azure.cn/zh-cn/event-hubs/event-hubs-about#key-architecture-components)_

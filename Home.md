@@ -17,11 +17,12 @@
 1. [【Azure Developer】Windows中通过pslist命令查看到Java进程和线程信息，但为什么和代码中打印出来的进程号不一致呢？](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-Developer%E3%80%91Windows%E4%B8%AD%E9%80%9A%E8%BF%87pslist%E5%91%BD%E4%BB%A4%E6%9F%A5%E7%9C%8B%E5%88%B0Java%E8%BF%9B%E7%A8%8B%E5%92%8C%E7%BA%BF%E7%A8%8B%E4%BF%A1%E6%81%AF%EF%BC%8C%E4%BD%86%E4%B8%BA%E4%BB%80%E4%B9%88%E5%92%8C%E4%BB%A3%E7%A0%81%E4%B8%AD%E6%89%93%E5%8D%B0%E5%87%BA%E6%9D%A5%E7%9A%84%E8%BF%9B%E7%A8%8B%E5%8F%B7%E4%B8%8D%E4%B8%80%E8%87%B4%E5%91%A2%EF%BC%9F)
 
 
+
 **[Azure App Service]**
 1. [开启Azure Function输出详细Debug日志 ( verbose)](https://github.com/LuBu0505/My-Code/wiki/%5BAzure-Function%5D%E5%BC%80%E5%90%AFAzure-Function%E8%BE%93%E5%87%BA%E8%AF%A6%E7%BB%86Debug%E6%97%A5%E5%BF%97-(---verbose))
 1. [App Service站点Header头中的中文信息显示乱码？当下载文件时，文件名也是乱码？](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%BA%94%E7%94%A8%E6%9C%8D%E5%8A%A1%E3%80%91App-Service%E7%AB%99%E7%82%B9Header%E5%A4%B4%E4%B8%AD%E7%9A%84%E4%B8%AD%E6%96%87%E4%BF%A1%E6%81%AF%E6%98%BE%E7%A4%BA%E4%B9%B1%E7%A0%81%EF%BC%9F%E5%BD%93%E4%B8%8B%E8%BD%BD%E6%96%87%E4%BB%B6%E6%97%B6%EF%BC%8C%E6%96%87%E4%BB%B6%E5%90%8D%E4%B9%9F%E6%98%AF%E4%B9%B1%E7%A0%81%EF%BC%9F)
 1. [【Azure 应用服务】App Service 在使用GIt本地部署，上传代码的路径为 home site repository，而不是站点的根目录 home site wwwroot。 这个是因为什么？](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%BA%94%E7%94%A8%E6%9C%8D%E5%8A%A1%E3%80%91App-Service-%E5%9C%A8%E4%BD%BF%E7%94%A8GIt%E6%9C%AC%E5%9C%B0%E9%83%A8%E7%BD%B2%EF%BC%8C%E4%B8%8A%E4%BC%A0%E4%BB%A3%E7%A0%81%E7%9A%84%E8%B7%AF%E5%BE%84%E4%B8%BA-home-site-repository%EF%BC%8C%E8%80%8C%E4%B8%8D%E6%98%AF%E7%AB%99%E7%82%B9%E7%9A%84%E6%A0%B9%E7%9B%AE%E5%BD%95-home-site-wwwroot%E3%80%82-%E8%BF%99%E4%B8%AA%E6%98%AF%E5%9B%A0%E4%B8%BA%E4%BB%80%E4%B9%88%EF%BC%9F)
-
+1. [【Azure Developer】Github Action部署资源(ARM模板)到Azure中国区时，遇见登录问题的解决办法](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-Developer%E3%80%91Github-Action%E9%83%A8%E7%BD%B2%E8%B5%84%E6%BA%90(ARM%E6%A8%A1%E6%9D%BF)%E5%88%B0Azure%E4%B8%AD%E5%9B%BD%E5%8C%BA%E6%97%B6%EF%BC%8C%E9%81%87%E8%A7%81%E7%99%BB%E5%BD%95%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E5%86%B3%E5%8A%9E%E6%B3%95)
 
 **[Azure Cloud Service]**
 

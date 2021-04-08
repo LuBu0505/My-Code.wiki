@@ -39,4 +39,4 @@
 1. [Event Hub Client 连接超时(OperationTimeout)测试及解说](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E4%BA%8B%E4%BB%B6%E4%B8%AD%E5%BF%83%E3%80%91Event-Hub-Client-%E8%BF%9E%E6%8E%A5%E8%B6%85%E6%97%B6(OperationTimeout)%E6%B5%8B%E8%AF%95%E5%8F%8A%E8%A7%A3%E8%AF%B4)
 
 **[Azure Storage Account]**
-1. [【Azure 存储服务】Azure Blob上传大文件(600MB)出现内存溢出情况(Java SDK)](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%AD%98%E5%82%A8%E6%9C%8D%E5%8A%A1%E3%80%91Azure-Blob%E4%B8%8A%E4%BC%A0%E5%A4%A7%E6%96%87%E4%BB%B6(600MB)%E5%87%BA%E7%8E%B0%E5%86%85%E5%AD%98%E6%BA%A2%E5%87%BA%E6%83%85%E5%86%B5(Java-SDK))
+1. [Azure Blob上传大文件(600MB)出现内存溢出情况(Java SDK)](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%AD%98%E5%82%A8%E6%9C%8D%E5%8A%A1%E3%80%91Azure-Blob%E4%B8%8A%E4%BC%A0%E5%A4%A7%E6%96%87%E4%BB%B6(600MB)%E5%87%BA%E7%8E%B0%E5%86%85%E5%AD%98%E6%BA%A2%E5%87%BA%E6%83%85%E5%86%B5(Java-SDK))

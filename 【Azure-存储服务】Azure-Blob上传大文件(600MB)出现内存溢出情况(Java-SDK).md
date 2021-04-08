@@ -17,6 +17,7 @@ blob.upload(inputStream, fileLength);
 
 升级后的SDK版本为8.3.0
 ```
+    <dependency>
       <groupId>com.microsoft.azure</groupId>
       <artifactId>azure-storage</artifactId>
       <version>8.3.0</version>

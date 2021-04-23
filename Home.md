@@ -18,6 +18,7 @@
 1. [Windows中通过pslist命令查看到Java进程和线程信息，但为什么和代码中打印出来的进程号不一致呢？](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-Developer%E3%80%91Windows%E4%B8%AD%E9%80%9A%E8%BF%87pslist%E5%91%BD%E4%BB%A4%E6%9F%A5%E7%9C%8B%E5%88%B0Java%E8%BF%9B%E7%A8%8B%E5%92%8C%E7%BA%BF%E7%A8%8B%E4%BF%A1%E6%81%AF%EF%BC%8C%E4%BD%86%E4%B8%BA%E4%BB%80%E4%B9%88%E5%92%8C%E4%BB%A3%E7%A0%81%E4%B8%AD%E6%89%93%E5%8D%B0%E5%87%BA%E6%9D%A5%E7%9A%84%E8%BF%9B%E7%A8%8B%E5%8F%B7%E4%B8%8D%E4%B8%80%E8%87%B4%E5%91%A2%EF%BC%9F)
 1. [Azure Graph SDK获取用户列表的问题: SDK中GraphServiceClient如何指向中国区的Endpoint](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-Developer%E3%80%91Azure-Graph-SDK%E8%8E%B7%E5%8F%96%E7%94%A8%E6%88%B7%E5%88%97%E8%A1%A8%E7%9A%84%E9%97%AE%E9%A2%98:-SDK%E4%B8%ADGraphServiceClient%E5%A6%82%E4%BD%95%E6%8C%87%E5%90%91%E4%B8%AD%E5%9B%BD%E5%8C%BA%E7%9A%84Endpoint%EF%BC%9Ahttps:--microsoftgraph.chinacloudapi.cn-v1.0)
 1. [在微软云中国区，如何使用Microsoft GraphAPI连接到B2C Tenant](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-Developer%E3%80%91%E5%9C%A8%E5%BE%AE%E8%BD%AF%E4%BA%91%E4%B8%AD%E5%9B%BD%E5%8C%BA%EF%BC%8C%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8Microsoft-GraphAPI%E8%BF%9E%E6%8E%A5%E5%88%B0B2C-Tenant)
+1. [使用Java SDK代码创建Azure VM （包含设置NSG，及添加数据磁盘SSD）](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-Developer%E3%80%91%E4%BD%BF%E7%94%A8Java-SDK%E4%BB%A3%E7%A0%81%E5%88%9B%E5%BB%BAAzure-VM-%EF%BC%88%E5%8C%85%E5%90%AB%E8%AE%BE%E7%BD%AENSG%EF%BC%8C%E5%8F%8A%E6%B7%BB%E5%8A%A0%E6%95%B0%E6%8D%AE%E7%A3%81%E7%9B%98SSD%EF%BC%89)
 
 
 **[Azure App Service]**

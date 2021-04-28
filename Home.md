@@ -40,6 +40,8 @@
 
 **[Azure Application Insights]**
 1. [Application Insights 对App Service的支持问题 ](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F%E8%A7%81%E8%A7%A3%E3%80%91-Application-Insights-%E5%AF%B9App-Service%E7%9A%84%E6%94%AF%E6%8C%81%E9%97%AE%E9%A2%98-%E4%BB%85%E8%87%AA%E5%B7%B1%E5%8F%AF%E8%A7%81)
+1. [通过Azure Funciton的门户启用Application Insights后，Application Insights无法收到监控数据](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F%E8%A7%81%E8%A7%A3%E3%80%91%E9%80%9A%E8%BF%87Azure-Funciton%E7%9A%84%E9%97%A8%E6%88%B7%E5%90%AF%E7%94%A8Application-Insights%E5%90%8E%EF%BC%8CApplication-Insights%E6%97%A0%E6%B3%95%E6%94%B6%E5%88%B0%E7%9B%91%E6%8E%A7%E6%95%B0%E6%8D%AE)
+
 
 **[Azure Event Hub]**
 1. [Event Hub Client 连接超时(OperationTimeout)测试及解说](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E4%BA%8B%E4%BB%B6%E4%B8%AD%E5%BF%83%E3%80%91Event-Hub-Client-%E8%BF%9E%E6%8E%A5%E8%B6%85%E6%97%B6(OperationTimeout)%E6%B5%8B%E8%AF%95%E5%8F%8A%E8%A7%A3%E8%AF%B4)

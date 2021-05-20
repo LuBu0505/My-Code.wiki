@@ -51,14 +51,14 @@ Get-AzTableRow -table $cloudTable -partitionKey $partitionKey | ft
 
 如果想使用过滤条件显示指定的行，可以使用-SelectColumn参数 Get-AzTableRow -Table $cloudTable -SelectColumn @('CounterName', 'Role','Maximum','Minimum')，同时多次测试发现下面截图中红色区域的4个参数即使不指定默认也是查询之后必带的参数
 
-Add alt text ![No alt text provided for this image](https://upload-images.jianshu.io/upload_images/26015776-8c53ef9f81a4ce0d?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![No alt text provided for this image](https://upload-images.jianshu.io/upload_images/26015776-8c53ef9f81a4ce0d?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 Get-AzTableRow -table cloudTable−partitionKey cloudTable−partitionKeypartitionKey 也是可以的
 
-Add alt text ![No alt text provided for this image](https://upload-images.jianshu.io/upload_images/26015776-2c77c83b292062a6?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![No alt text provided for this image](https://upload-images.jianshu.io/upload_images/26015776-2c77c83b292062a6?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 ### 问题四： 使用-SelectColumn参数出错
 
-Add alt text ![No alt text provided for this image](https://upload-images.jianshu.io/upload_images/26015776-763d36675edbabd9?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![No alt text provided for this image](https://upload-images.jianshu.io/upload_images/26015776-763d36675edbabd9?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 SelectColumn参数问题原因时AzTable安装的并不是最新版本（2.0.4），更新了module后，版本2.1.0再使用SelectColumn参数是正常的。

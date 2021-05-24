@@ -32,6 +32,7 @@
 1. [App Service Azure Function的出站连接过多而引起了SNAT端口耗尽，导致一些新的请求出现超时错误(Timeout)](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%BA%94%E7%94%A8%E6%9C%8D%E5%8A%A1%E3%80%91App-Service-Azure-Function%E7%9A%84%E5%87%BA%E7%AB%99%E8%BF%9E%E6%8E%A5%E8%BF%87%E5%A4%9A%E8%80%8C%E5%BC%95%E8%B5%B7%E4%BA%86SNAT%E7%AB%AF%E5%8F%A3%E8%80%97%E5%B0%BD%EF%BC%8C%E5%AF%BC%E8%87%B4%E4%B8%80%E4%BA%9B%E6%96%B0%E7%9A%84%E8%AF%B7%E6%B1%82%E5%87%BA%E7%8E%B0%E8%B6%85%E6%97%B6%E9%94%99%E8%AF%AF(Timeout))
 1. [备份网站时由于文件太大了，导致应用服务备份失败。如何解决？](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%BA%94%E7%94%A8%E6%9C%8D%E5%8A%A1%E3%80%91%E5%A4%87%E4%BB%BD%E7%BD%91%E7%AB%99%E6%97%B6%E7%94%B1%E4%BA%8E%E6%96%87%E4%BB%B6%E5%A4%AA%E5%A4%A7%E4%BA%86%EF%BC%8C%E5%AF%BC%E8%87%B4%E5%BA%94%E7%94%A8%E6%9C%8D%E5%8A%A1%E5%A4%87%E4%BB%BD%E5%A4%B1%E8%B4%A5%E3%80%82%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3%EF%BC%9F)
 1. [Function App和Powershell 集成问题, 如何安装PowerShell的依赖模块](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-Function%E3%80%91Function-App%E5%92%8CPowershell-%E9%9B%86%E6%88%90%E9%97%AE%E9%A2%98,-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85PowerShell%E7%9A%84%E4%BE%9D%E8%B5%96%E6%A8%A1%E5%9D%97)
+1. [遇见“无法创建hybrid connection for App Service”的解决办法](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%BA%94%E7%94%A8%E6%9C%8D%E5%8A%A1%E3%80%91%E9%81%87%E8%A7%81%E2%80%9C%E6%97%A0%E6%B3%95%E5%88%9B%E5%BB%BAhybrid-connection-for-App-Service%E2%80%9D%E7%9A%84%E8%A7%A3%E5%86%B3%E5%8A%9E%E6%B3%95)
 
 **[Azure Cloud Service]**
 

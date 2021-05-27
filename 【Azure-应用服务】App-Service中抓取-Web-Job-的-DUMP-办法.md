@@ -2,9 +2,9 @@
 
 使用Azure App Service，也可以部署一个Java程序作为Web Job运行。运行一个 .Jar 文件只需要以下4步：
 
-1）打包一个 .jar 文件
+1）把Java应用打包成一个 .jar 文件
 
-2）创建一个 run.bat文件，并在文件中设置PATH 和 java -har运行命令，内容如下：
+2）创建一个 run.bat文件，并在文件中设置PATH 和 java -jar运行命令，内容如下：
 ```
 set PATH=%PATH%;%JAVA_HOME%/bin
 java -jar filename.jar

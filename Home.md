@@ -34,6 +34,7 @@
 1. [Function App和Powershell 集成问题, 如何安装PowerShell的依赖模块](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-Function%E3%80%91Function-App%E5%92%8CPowershell-%E9%9B%86%E6%88%90%E9%97%AE%E9%A2%98,-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85PowerShell%E7%9A%84%E4%BE%9D%E8%B5%96%E6%A8%A1%E5%9D%97)
 1. [遇见“无法创建hybrid connection for App Service”的解决办法](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%BA%94%E7%94%A8%E6%9C%8D%E5%8A%A1%E3%80%91%E9%81%87%E8%A7%81%E2%80%9C%E6%97%A0%E6%B3%95%E5%88%9B%E5%BB%BAhybrid-connection-for-App-Service%E2%80%9D%E7%9A%84%E8%A7%A3%E5%86%B3%E5%8A%9E%E6%B3%95)
 1. [App Service中抓取 Web Job 的 DUMP 办法](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%BA%94%E7%94%A8%E6%9C%8D%E5%8A%A1%E3%80%91App-Service%E4%B8%AD%E6%8A%93%E5%8F%96-Web-Job-%E7%9A%84-DUMP-%E5%8A%9E%E6%B3%95)
+1. [记一次Azure Spring Cloud 的部署错误 (Failed to wait for deployment instances to be ready)](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%BA%94%E7%94%A8%E6%9C%8D%E5%8A%A1%E3%80%91%E8%AE%B0%E4%B8%80%E6%AC%A1Azure-Spring-Cloud-%E7%9A%84%E9%83%A8%E7%BD%B2%E9%94%99%E8%AF%AF-(Failed-to-wait-for-deployment-instances-to-be-ready))
 
 **[Azure Cloud Service]**
 1. [Azure Cloud Service 创建 Alert 指南 [基于旧版 Alert(Classic)不可用情况下]](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E4%BA%91%E6%9C%8D%E5%8A%A1%E3%80%91Azure-Cloud-Service-%E5%88%9B%E5%BB%BA-Alert-%E6%8C%87%E5%8D%97-%5B%E5%9F%BA%E4%BA%8E%E6%97%A7%E7%89%88-Alert(Classic)%E4%B8%8D%E5%8F%AF%E7%94%A8%E6%83%85%E5%86%B5%E4%B8%8B%5D)

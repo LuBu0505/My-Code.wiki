@@ -40,6 +40,7 @@
 1. [Azure Cloud Service 创建 Alert 指南 [基于旧版 Alert(Classic)不可用情况下]](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E4%BA%91%E6%9C%8D%E5%8A%A1%E3%80%91Azure-Cloud-Service-%E5%88%9B%E5%BB%BA-Alert-%E6%8C%87%E5%8D%97-%5B%E5%9F%BA%E4%BA%8E%E6%97%A7%E7%89%88-Alert(Classic)%E4%B8%8D%E5%8F%AF%E7%94%A8%E6%83%85%E5%86%B5%E4%B8%8B%5D)
 
 **[Azure APIM]**
+1. [Azure API Management通过请求中的Path来限定其被访问的频率(如1秒一次)](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-API-%E7%AE%A1%E7%90%86%E3%80%91Azure-API-Management%E9%80%9A%E8%BF%87%E8%AF%B7%E6%B1%82%E4%B8%AD%E7%9A%84Path%E6%9D%A5%E9%99%90%E5%AE%9A%E5%85%B6%E8%A2%AB%E8%AE%BF%E9%97%AE%E7%9A%84%E9%A2%91%E7%8E%87(%E5%A6%821%E7%A7%92%E4%B8%80%E6%AC%A1))
 
 **[Azure Redis Cache]** 
 1. [Linux VM使用6380端口(SSL方式)连接Azure Redis (redis cli & stunnel)](https://github.com/LuBu0505/My-Code/wiki/%5BAzure-Redis-Cache%5D-Linux-VM%E4%BD%BF%E7%94%A86380%E7%AB%AF%E5%8F%A3(SSL%E6%96%B9%E5%BC%8F)%E8%BF%9E%E6%8E%A5Azure-Redis-(redis-cli-&-stunnel))
@@ -53,6 +54,7 @@
 
 **[Azure Event Hub]**
 1. [Event Hub Client 连接超时(OperationTimeout)测试及解说](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E4%BA%8B%E4%BB%B6%E4%B8%AD%E5%BF%83%E3%80%91Event-Hub-Client-%E8%BF%9E%E6%8E%A5%E8%B6%85%E6%97%B6(OperationTimeout)%E6%B5%8B%E8%AF%95%E5%8F%8A%E8%A7%A3%E8%AF%B4)
+1. [azure spring cloud stream binder eventhubs客户端组件问题, 实践消息非顺序可达](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E4%BA%8B%E4%BB%B6%E4%B8%AD%E5%BF%83%E3%80%91azure-spring-cloud-stream-binder-eventhubs%E5%AE%A2%E6%88%B7%E7%AB%AF%E7%BB%84%E4%BB%B6%E9%97%AE%E9%A2%98,-%E5%AE%9E%E8%B7%B5%E6%B6%88%E6%81%AF%E9%9D%9E%E9%A1%BA%E5%BA%8F%E5%8F%AF%E8%BE%BE)
 
 **[Azure Storage Account]**
 1. [Azure Blob上传大文件(600MB)出现内存溢出情况(Java SDK)](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%AD%98%E5%82%A8%E6%9C%8D%E5%8A%A1%E3%80%91Azure-Blob%E4%B8%8A%E4%BC%A0%E5%A4%A7%E6%96%87%E4%BB%B6(600MB)%E5%87%BA%E7%8E%B0%E5%86%85%E5%AD%98%E6%BA%A2%E5%87%BA%E6%83%85%E5%86%B5(Java-SDK))

@@ -6,6 +6,8 @@
 1. [如何解决Principal 2330xxxxxxxxxxxxxxxxxxxx31efc5 does not exist in the directory xxxxxxxx xxxx xxxx xxxx xxxxxxxxxxxx问题](https://github.com/LuBu0505/My-Code/wiki/%5BAzure-Environment%5D%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3Principal-2330xxxxxxxxxxxxxxxxxxxx31efc5-does-not-exist-in-the-directory-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx%E9%97%AE%E9%A2%98)
 1. [在Windows系统中 使用Terraform创建中国区Azure资源步骤（入门级）](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E7%8E%AF%E5%A2%83%E3%80%91%E5%9C%A8Windows%E7%B3%BB%E7%BB%9F%E4%B8%AD-%E4%BD%BF%E7%94%A8Terraform%E5%88%9B%E5%BB%BA%E4%B8%AD%E5%9B%BD%E5%8C%BAAzure%E8%B5%84%E6%BA%90%E6%AD%A5%E9%AA%A4%EF%BC%88%E5%85%A5%E9%97%A8%E7%BA%A7%EF%BC%89)
 1. [在Azure虚拟机(经典) 的资源中，使用SDK导出VM列表的办法](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E7%8E%AF%E5%A2%83%E3%80%91%E5%9C%A8Azure%E8%99%9A%E6%8B%9F%E6%9C%BA(%E7%BB%8F%E5%85%B8)-%E7%9A%84%E8%B5%84%E6%BA%90%E4%B8%AD%EF%BC%8C%E4%BD%BF%E7%94%A8SDK%E5%AF%BC%E5%87%BAVM%E5%88%97%E8%A1%A8%E7%9A%84%E5%8A%9E%E6%B3%95)
+1. [Azure Key Vault (密钥保管库)中所保管的Keys, Secrets，Certificates是否可以实现数据粒度的权限控制呢？](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E7%8E%AF%E5%A2%83%E3%80%91Azure-Key-Vault-(%E5%AF%86%E9%92%A5%E4%BF%9D%E7%AE%A1%E5%BA%93)%E4%B8%AD%E6%89%80%E4%BF%9D%E7%AE%A1%E7%9A%84Keys,-Secrets%EF%BC%8CCertificates%E6%98%AF%E5%90%A6%E5%8F%AF%E4%BB%A5%E5%AE%9E%E7%8E%B0%E6%95%B0%E6%8D%AE%E7%B2%92%E5%BA%A6%E7%9A%84%E6%9D%83%E9%99%90%E6%8E%A7%E5%88%B6%E5%91%A2%EF%BC%9F)
+
 
 **[Azure Developer]**
 1. [使用.Net Core解析JSON的笔记](https://github.com/LuBu0505/My-Code/wiki/%5BAzure-Developer%5D%E4%BD%BF%E7%94%A8.Net-Core%E8%A7%A3%E6%9E%90JSON%E7%9A%84%E7%AC%94%E8%AE%B0)

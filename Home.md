@@ -39,9 +39,13 @@
 1. [记一次Azure Spring Cloud 的部署错误 (Failed to wait for deployment instances to be ready)](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%BA%94%E7%94%A8%E6%9C%8D%E5%8A%A1%E3%80%91%E8%AE%B0%E4%B8%80%E6%AC%A1Azure-Spring-Cloud-%E7%9A%84%E9%83%A8%E7%BD%B2%E9%94%99%E8%AF%AF-(Failed-to-wait-for-deployment-instances-to-be-ready))
 1. [Azure Function 不能被触发](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%BA%94%E7%94%A8%E6%9C%8D%E5%8A%A1%E3%80%91Azure-Function-%E4%B8%8D%E8%83%BD%E8%A2%AB%E8%A7%A6%E5%8F%91)
 1. [由-Azure-Functions-runtime-is-unreachable-的错误消息推导出-ASYNC(异步）和-SYNC(同步）混用而引起ThreadPool耗尽问题](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%BA%94%E7%94%A8%E6%9C%8D%E5%8A%A1%E3%80%91%E7%94%B1-Azure-Functions-runtime-is-unreachable-%E7%9A%84%E9%94%99%E8%AF%AF%E6%B6%88%E6%81%AF%E6%8E%A8%E5%AF%BC%E5%87%BA-ASYNC(%E5%BC%82%E6%AD%A5%EF%BC%89%E5%92%8C-SYNC(%E5%90%8C%E6%AD%A5%EF%BC%89%E6%B7%B7%E7%94%A8%E8%80%8C%E5%BC%95%E8%B5%B7ThreadPool%E8%80%97%E5%B0%BD%E9%97%AE%E9%A2%98)
+1. [由Web App“无法连接数据库”而逐步分析到解析内网地址的办法(SQL和Redis开启private endpoint，只能通过内网访问，无法从公网访问的情况下）](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%BA%94%E7%94%A8%E6%9C%8D%E5%8A%A1%E3%80%91%E7%94%B1Web-App%E2%80%9C%E6%97%A0%E6%B3%95%E8%BF%9E%E6%8E%A5%E6%95%B0%E6%8D%AE%E5%BA%93%E2%80%9D%E8%80%8C%E9%80%90%E6%AD%A5%E5%88%86%E6%9E%90%E5%88%B0%E8%A7%A3%E6%9E%90%E5%86%85%E7%BD%91%E5%9C%B0%E5%9D%80%E7%9A%84%E5%8A%9E%E6%B3%95(SQL%E5%92%8CRedis%E5%BC%80%E5%90%AFprivate-endpoint%EF%BC%8C%E5%8F%AA%E8%83%BD%E9%80%9A%E8%BF%87%E5%86%85%E7%BD%91%E8%AE%BF%E9%97%AE%EF%BC%8C%E6%97%A0%E6%B3%95%E4%BB%8E%E5%85%AC%E7%BD%91%E8%AE%BF%E9%97%AE%E7%9A%84%E6%83%85%E5%86%B5%E4%B8%8B%EF%BC%89)
+
 
 **[Azure Cloud Service]**
 1. [Azure Cloud Service 创建 Alert 指南 [基于旧版 Alert(Classic)不可用情况下]](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E4%BA%91%E6%9C%8D%E5%8A%A1%E3%80%91Azure-Cloud-Service-%E5%88%9B%E5%BB%BA-Alert-%E6%8C%87%E5%8D%97-%5B%E5%9F%BA%E4%BA%8E%E6%97%A7%E7%89%88-Alert(Classic)%E4%B8%8D%E5%8F%AF%E7%94%A8%E6%83%85%E5%86%B5%E4%B8%8B%5D)
+
+
 
 **[Azure APIM]**
 1. [Azure API Management通过请求中的Path来限定其被访问的频率(如1秒一次)](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-API-%E7%AE%A1%E7%90%86%E3%80%91Azure-API-Management%E9%80%9A%E8%BF%87%E8%AF%B7%E6%B1%82%E4%B8%AD%E7%9A%84Path%E6%9D%A5%E9%99%90%E5%AE%9A%E5%85%B6%E8%A2%AB%E8%AE%BF%E9%97%AE%E7%9A%84%E9%A2%91%E7%8E%87(%E5%A6%821%E7%A7%92%E4%B8%80%E6%AC%A1))

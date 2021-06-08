@@ -23,6 +23,7 @@
 1. [在微软云中国区，如何使用Microsoft GraphAPI连接到B2C Tenant](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-Developer%E3%80%91%E5%9C%A8%E5%BE%AE%E8%BD%AF%E4%BA%91%E4%B8%AD%E5%9B%BD%E5%8C%BA%EF%BC%8C%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8Microsoft-GraphAPI%E8%BF%9E%E6%8E%A5%E5%88%B0B2C-Tenant)
 1. [使用Java SDK代码创建Azure VM （包含设置NSG，及添加数据磁盘SSD）](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-Developer%E3%80%91%E4%BD%BF%E7%94%A8Java-SDK%E4%BB%A3%E7%A0%81%E5%88%9B%E5%BB%BAAzure-VM-%EF%BC%88%E5%8C%85%E5%90%AB%E8%AE%BE%E7%BD%AENSG%EF%BC%8C%E5%8F%8A%E6%B7%BB%E5%8A%A0%E6%95%B0%E6%8D%AE%E7%A3%81%E7%9B%98SSD%EF%BC%89)
 1. [使用Microsoft Graph API 批量创建用户,先后遇见的三个错误及解决办法](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-Developer%E3%80%91%E4%BD%BF%E7%94%A8Microsoft-Graph-API-%E6%89%B9%E9%87%8F%E5%88%9B%E5%BB%BA%E7%94%A8%E6%88%B7,%E5%85%88%E5%90%8E%E9%81%87%E8%A7%81%E7%9A%84%E4%B8%89%E4%B8%AA%E9%94%99%E8%AF%AF%E5%8F%8A%E8%A7%A3%E5%86%B3%E5%8A%9E%E6%B3%95)
+1. [使用 Python SDK连接Azure Storage Account, 计算Blob大小代码示例](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-Developer%E3%80%91%E4%BD%BF%E7%94%A8-Python-SDK%E8%BF%9E%E6%8E%A5Azure-Storage-Account,-%E8%AE%A1%E7%AE%97Blob%E5%A4%A7%E5%B0%8F%E4%BB%A3%E7%A0%81%E7%A4%BA%E4%BE%8B)
 
 
 **[Azure App Service]**

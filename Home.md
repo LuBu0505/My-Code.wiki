@@ -55,6 +55,8 @@
 1. [Linux VM使用6380端口(SSL方式)连接Azure Redis (redis cli & stunnel)](https://github.com/LuBu0505/My-Code/wiki/%5BAzure-Redis-Cache%5D-Linux-VM%E4%BD%BF%E7%94%A86380%E7%AB%AF%E5%8F%A3(SSL%E6%96%B9%E5%BC%8F)%E8%BF%9E%E6%8E%A5Azure-Redis-(redis-cli-&-stunnel))
 1. [Redis性能指标之Server Load](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-Redis-%E7%BC%93%E5%AD%98%E3%80%91Redis%E6%80%A7%E8%83%BD%E6%8C%87%E6%A0%87%E4%B9%8BServer-Load)
 1. [Azure Cache for Redis 专用终结点, 虚拟网络, 公网访问链路](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-Redis-%E7%BC%93%E5%AD%98%E3%80%91Azure-Cache-for-Redis-%E4%B8%93%E7%94%A8%E7%BB%88%E7%BB%93%E7%82%B9,-%E8%99%9A%E6%8B%9F%E7%BD%91%E7%BB%9C,-%E5%85%AC%E7%BD%91%E8%AE%BF%E9%97%AE%E9%93%BE%E8%B7%AF)
+1. [如何使得Azure Redis可以仅从内网访问？ Config 及 Timeout参数配置](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-Redis-%E7%BC%93%E5%AD%98%E3%80%91%E5%A6%82%E4%BD%95%E4%BD%BF%E5%BE%97Azure-Redis%E5%8F%AF%E4%BB%A5%E4%BB%85%E4%BB%8E%E5%86%85%E7%BD%91%E8%AE%BF%E9%97%AE%EF%BC%9F-Config-%E5%8F%8A-Timeout%E5%8F%82%E6%95%B0%E9%85%8D%E7%BD%AE)
+
 
 **[Azure Application Insights]**
 1. [Application Insights 对App Service的支持问题 ](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F%E8%A7%81%E8%A7%A3%E3%80%91-Application-Insights-%E5%AF%B9App-Service%E7%9A%84%E6%94%AF%E6%8C%81%E9%97%AE%E9%A2%98-%E4%BB%85%E8%87%AA%E5%B7%B1%E5%8F%AF%E8%A7%81)

@@ -67,6 +67,7 @@
 1. [Event Hub Client 连接超时(OperationTimeout)测试及解说](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E4%BA%8B%E4%BB%B6%E4%B8%AD%E5%BF%83%E3%80%91Event-Hub-Client-%E8%BF%9E%E6%8E%A5%E8%B6%85%E6%97%B6(OperationTimeout)%E6%B5%8B%E8%AF%95%E5%8F%8A%E8%A7%A3%E8%AF%B4)
 1. [azure spring cloud stream binder eventhubs客户端组件问题, 实践消息非顺序可达](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E4%BA%8B%E4%BB%B6%E4%B8%AD%E5%BF%83%E3%80%91azure-spring-cloud-stream-binder-eventhubs%E5%AE%A2%E6%88%B7%E7%AB%AF%E7%BB%84%E4%BB%B6%E9%97%AE%E9%A2%98,-%E5%AE%9E%E8%B7%B5%E6%B6%88%E6%81%AF%E9%9D%9E%E9%A1%BA%E5%BA%8F%E5%8F%AF%E8%BE%BE)
 1. [为应用程序网关(Application Gateway with WAF) 配置诊断日志，发送到事件中心](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E4%BA%8B%E4%BB%B6%E4%B8%AD%E5%BF%83%E3%80%91%E4%B8%BA%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F%E7%BD%91%E5%85%B3(Application-Gateway-with-WAF)-%E9%85%8D%E7%BD%AE%E8%AF%8A%E6%96%AD%E6%97%A5%E5%BF%97%EF%BC%8C%E5%8F%91%E9%80%81%E5%88%B0%E4%BA%8B%E4%BB%B6%E4%B8%AD%E5%BF%83)
+1. [ Event Grid(事件网格) Azure Functions处理IOT Hub中的消息](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E4%BA%8B%E4%BB%B6%E4%B8%AD%E5%BF%83%E3%80%91-Event-Grid(%E4%BA%8B%E4%BB%B6%E7%BD%91%E6%A0%BC)-Azure-Functions%E5%A4%84%E7%90%86IOT-Hub%E4%B8%AD%E7%9A%84%E6%B6%88%E6%81%AF)
 
 
 **[Azure Storage Account]**

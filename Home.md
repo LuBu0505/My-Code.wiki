@@ -7,6 +7,7 @@
 1. [在Windows系统中 使用Terraform创建中国区Azure资源步骤（入门级）](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E7%8E%AF%E5%A2%83%E3%80%91%E5%9C%A8Windows%E7%B3%BB%E7%BB%9F%E4%B8%AD-%E4%BD%BF%E7%94%A8Terraform%E5%88%9B%E5%BB%BA%E4%B8%AD%E5%9B%BD%E5%8C%BAAzure%E8%B5%84%E6%BA%90%E6%AD%A5%E9%AA%A4%EF%BC%88%E5%85%A5%E9%97%A8%E7%BA%A7%EF%BC%89)
 1. [在Azure虚拟机(经典) 的资源中，使用SDK导出VM列表的办法](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E7%8E%AF%E5%A2%83%E3%80%91%E5%9C%A8Azure%E8%99%9A%E6%8B%9F%E6%9C%BA(%E7%BB%8F%E5%85%B8)-%E7%9A%84%E8%B5%84%E6%BA%90%E4%B8%AD%EF%BC%8C%E4%BD%BF%E7%94%A8SDK%E5%AF%BC%E5%87%BAVM%E5%88%97%E8%A1%A8%E7%9A%84%E5%8A%9E%E6%B3%95)
 1. [Azure Key Vault (密钥保管库)中所保管的Keys, Secrets，Certificates是否可以实现数据粒度的权限控制呢？](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E7%8E%AF%E5%A2%83%E3%80%91Azure-Key-Vault-(%E5%AF%86%E9%92%A5%E4%BF%9D%E7%AE%A1%E5%BA%93)%E4%B8%AD%E6%89%80%E4%BF%9D%E7%AE%A1%E7%9A%84Keys,-Secrets%EF%BC%8CCertificates%E6%98%AF%E5%90%A6%E5%8F%AF%E4%BB%A5%E5%AE%9E%E7%8E%B0%E6%95%B0%E6%8D%AE%E7%B2%92%E5%BA%A6%E7%9A%84%E6%9D%83%E9%99%90%E6%8E%A7%E5%88%B6%E5%91%A2%EF%BC%9F)
+1. [由为存储账号（Storage Account）拒绝分配权限而引出的Azure 蓝图（Blueprint）使用问题](https://github.com/LuBu0505/My-Code/wiki/%E3%80%90Azure-%E7%8E%AF%E5%A2%83%E3%80%91%E7%94%B1%E4%B8%BA%E5%AD%98%E5%82%A8%E8%B4%A6%E5%8F%B7%EF%BC%88Storage-Account%EF%BC%89%E6%8B%92%E7%BB%9D%E5%88%86%E9%85%8D%E6%9D%83%E9%99%90%E8%80%8C%E5%BC%95%E5%87%BA%E7%9A%84Azure-%E8%93%9D%E5%9B%BE%EF%BC%88Blueprint%EF%BC%89%E4%BD%BF%E7%94%A8%E9%97%AE%E9%A2%98)
 
 
 **[Azure Developer]**

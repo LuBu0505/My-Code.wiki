@@ -44,7 +44,7 @@ java  -javaagent:agent/applicationinsights-agent-3.1.0.jar -jar target/spring-bo
 ** *备注：****监视数据可能需要几分钟时间才能在门户中显示。*
 
 ## 效果展示：
- ![https://img2020.cnblogs.com/blog/2127802/202107/2127802-20210708175208994-642697885.gif](https://img2020.cnblogs.com/blog/2127802/202107/2127802-20210708175208994-642697885.gif)
+![Application Insights Java Agent 3.1.0](https://github.com/LuBu0505/My-Code/blob/main/wiki_pic/ai%20java%20agent.gif?raw=true)
 
 以上展示成功的采集到Java应用的所有请求及请求所产生的两个外部依赖，一个访问azure blob文件，一个是请求博客园文章地址。
 
@@ -114,7 +114,7 @@ Sampling有两种方式：一种是应用的所有请求采样率都下降，不
 ```
 
 修改完* applicationinsights.json* 文件后，重启应用。验证结果：
- ![https://img2020.cnblogs.com/blog/2127802/202107/2127802-20210708183652895-1922878904.gif](https://img2020.cnblogs.com/blog/2127802/202107/2127802-20210708183652895-1922878904.gif)
+![AI Sampling overrides](https://github.com/LuBu0505/My-Code/raw/main/wiki_pic/ai%20sampling%20overrides.gif)
 
 **附件一：**如果需要对多个请求URL进行采样率修改。在节点overrides中的数组中不停加入attributes内容即可。如：
 ```

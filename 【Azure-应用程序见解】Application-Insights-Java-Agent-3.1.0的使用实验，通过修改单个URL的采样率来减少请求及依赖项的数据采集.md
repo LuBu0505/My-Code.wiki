@@ -151,6 +151,122 @@ Sampling有两种方式：一种是应用的所有请求采样率都下降，不
    }
 }
 ```
+**附件二：**对整体采样率设置为非常小，如1，但是对一些重点的URL则设置为100. 
+```
+{
+   "connectionString": "InstrumentationKey=xxxxxxxxxxxxxx;EndpointSuffix=applicationinsights.azure.cn;IngestionEndpoint=https://xxxxxxxx.in.applicationinsights.azure.cn/",
+   "role": {
+      "name": "Java App Test 16"
+   },
+   "sampling": {
+      "percentage": 1
+   },
+   "preview": {
+      "sampling": {
+         "overrides": [
+            {
+               "attributes": [
+                  {
+                     "key": "http.url",
+                     "value": "http?://[^/]+/v1/member+(/[\\w-./?%&=]*)?$",
+                     "matchType": "regexp"
+                  }
+               ],
+               "percentage": 100
+            },
+            {
+               "attributes": [
+                  {
+                     "key": "http.url",
+                     "value": "http?://[^/]+/blob",
+                     "matchType": "regexp"
+                  }
+               ],
+               "percentage": 0
+            },
+            {
+               "attributes": [
+                  {
+                     "key": "http.url",
+                     "value": "http?://[^/]+/out",
+                     "matchType": "regexp"
+                  }
+               ],
+               "percentage": 100
+            },
+            {
+               "attributes": [
+                  {
+                     "key": "http.url",
+                     "value": "https?://[^/]+/lulight/p/14978216.html",
+                     "matchType": "regexp"
+                  }
+               ],
+               "percentage": 0
+            }
+         ]
+      }
+   }
+}
+```
+
+**附件三**：如何验证正则表达式的正确性及在JAVA中的正确字符串（需要注意转义）
+
+验证站点：[**https://c.runoob.com/front-end/854**](https://c.runoob.com/front-end/854)
+  ![image.png](https://upload-images.jianshu.io/upload_images/26015776-8a224d5f629e30a4.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
+然后点击生成代码，发现Java部分中所使用的字符串，COPY出来放入applicationinsights.json文件中。
+  ![image.png](https://upload-images.jianshu.io/upload_images/26015776-4d9cb9794f71be8f.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
+**附件四**：如果在启动AI Java Agent 出现 “java.util.regex.PatternSyntaxException: Unclosed character class near index 28”， 则一定要根据#3中的方式来检查 applicationinsights.json 中正则表达式是否正确。
+```
+2021-07-27 15:47:46.936+08 ERROR c.m.applicationinsights.agent - ApplicationInsights Java Agent 3.1.0 failed to start
+java.util.regex.PatternSyntaxException: Unclosed character class near index 28
+http?://[^/]+/v1/member?/[^]+
+                            ^
+    at java.util.regex.Pattern.error(Pattern.java:1969)
+    at java.util.regex.Pattern.clazz(Pattern.java:2562)
+    at java.util.regex.Pattern.sequence(Pattern.java:2077)
+    at java.util.regex.Pattern.expr(Pattern.java:2010)
+    at java.util.regex.Pattern.compile(Pattern.java:1702)
+    at java.util.regex.Pattern.<init>(Pattern.java:1352)
+    at java.util.regex.Pattern.compile(Pattern.java:1028)
+    at com.microsoft.applicationinsights.agent.internal.sampling.SamplingOverrides$RegexpMatcher.<init>(SamplingOverrides.java:179)
+    at com.microsoft.applicationinsights.agent.internal.sampling.SamplingOverrides$RegexpMatcher.<init>(SamplingOverrides.java:173)
+    at com.microsoft.applicationinsights.agent.internal.sampling.SamplingOverrides$MatcherGroup.toPredicate(SamplingOverrides.java:150)
+    at com.microsoft.applicationinsights.agent.internal.sampling.SamplingOverrides$MatcherGroup.<init>(SamplingOverrides.java:123)
+    at com.microsoft.applicationinsights.agent.internal.sampling.SamplingOverrides$MatcherGroup.<init>(SamplingOverrides.java:115)
+    at com.microsoft.applicationinsights.agent.internal.sampling.SamplingOverrides.<init>(SamplingOverrides.java:28)
+    at com.microsoft.applicationinsights.agent.internal.sampling.Samplers.getSampler(Samplers.java:9)
+    at com.microsoft.applicationinsights.agent.internal.wasbootstrap.OpenTelemetryConfigurer.configure(OpenTelemetryConfigurer.java:39)
+    at io.opentelemetry.sdk.autoconfigure.TracerProviderConfiguration.configureTracerProvider(TracerProviderConfiguration.java:40)
+    at io.opentelemetry.sdk.autoconfigure.OpenTelemetrySdkAutoConfiguration.initialize(OpenTelemetrySdkAutoConfiguration.java:45)
+    at io.opentelemetry.javaagent.tooling.OpenTelemetryInstaller.installAgentTracer(OpenTelemetryInstaller.java:36)
+    at io.opentelemetry.javaagent.tooling.OpenTelemetryInstaller.beforeByteBuddyAgent(OpenTelemetryInstaller.java:27)
+    at io.opentelemetry.javaagent.tooling.AgentInstaller.installComponentsBeforeByteBuddy(AgentInstaller.java:180)
+    at io.opentelemetry.javaagent.tooling.AgentInstaller.installBytebuddyAgent(AgentInstaller.java:114)
+    at io.opentelemetry.javaagent.tooling.AgentInstaller.installBytebuddyAgent(AgentInstaller.java:98)
+    at com.microsoft.applicationinsights.agent.internal.wasbootstrap.MainEntryPoint.start(MainEntryPoint.java:89)
+    at io.opentelemetry.javaagent.tooling.AgentInstallerOverride.installBytebuddyAgent(AgentInstallerOverride.java:11)
+    at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+    at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+    at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+    at java.lang.reflect.Method.invoke(Method.java:498)
+    at io.opentelemetry.javaagent.bootstrap.AgentInitializer.startAgent(AgentInitializer.java:50)
+    at io.opentelemetry.javaagent.bootstrap.AgentInitializer.initialize(AgentInitializer.java:30)
+    at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+    at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+    at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+    at java.lang.reflect.Method.invoke(Method.java:498)
+    at io.opentelemetry.javaagent.OpenTelemetryAgent.premain(OpenTelemetryAgent.java:66)
+    at com.microsoft.applicationinsights.agent.Agent.premain(Agent.java:41)
+    at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+    at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+    at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+    at java.lang.reflect.Method.invoke(Method.java:498)
+    at sun.instrument.InstrumentationImpl.loadClassAndStartAgent(InstrumentationImpl.java:386)
+    at sun.instrument.InstrumentationImpl.loadClassAndCallPremain(InstrumentationImpl.java:401)
+```
 
 ## 参考资料
 

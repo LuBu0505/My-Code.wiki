@@ -7,7 +7,7 @@
 
 # 问题解答
 
-问题的关键在于调用APIM请求时，Request Header 中必须包含的参数 **Ocp-Apim-Trace**， 并设置值为True。需要注意的是**Ocp-Apim-Trace **需要和 **Ocp-Apim-Subscription-Key** 配对出现，才能起效。 当请求发送后，请求从APIM的响应(Response)的Header中会包含 `**ocp-apim-trace-location**，它的值就是该请求的Trace文件在Stroage Account存储的URL，下载到本地后即可查看Trace内容。`
+问题的关键在于调用APIM请求时，Request Header 中必须包含的参数 **Ocp-Apim-Trace**， 并设置值为True。需要注意的是**Ocp-Apim-Trace **需要和 **Ocp-Apim-Subscription-Key** 配对出现，才能起效。 当请求发送后，请求从APIM的响应(Response)的Header中会包含 `**ocp-apim-trace-location**`，它的值就是该请求的Trace文件在Stroage Account存储的URL，下载到本地后即可查看Trace内容。
 
 ## **Request Header：**
 ```

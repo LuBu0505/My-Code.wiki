@@ -18,7 +18,7 @@
 ![image.png](https://upload-images.jianshu.io/upload_images/26015776-53afc83d5add3664.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 PowerShell 脚本为：
-
+```
 $subId = "Your Azure subscription ID" #e.g. "1fb8fadf-03a3-4253-8993-65391f432d3a"
 $tenantId = "Your Azure AD Tenant or Organization ID" #e.g. 0e054eb4-e5d0-43b8-ba1e-d7b5156f6da8"
 $appObjectID = "Application Object ID that has been registered in AAD" #e.g. "2215b54a-df84-453f-b4db-ae079c0d2619" 
@@ -29,7 +29,7 @@ az account set --subscription $subId
 # 中国区graph的地址为：https://microsoftgraph.chinacloudapi.cn，需要进行替换
 
 az rest --method PATCH --uri "https://microsoftgraph.chinacloudapi.cn/v1.0/$($tenantId)/applications/$($appObjectID)" --body "{'requiredResourceAccess':[{'resourceAccess': [{'id': 'e1fe6dd8-ba31-4d61-89e7-88639da4683d','type': 'Scope'},{'id': '7ab1d382-f21e-4acd-a863-ba3e13f7da61','type': 'Role'}],'resourceAppId': '00000003-0000-0000-c000-000000000000'},{'resourceAccess': [{'id': '5778995a-e1bf-45b8-affa-663a9f3f4d04','type': 'Role'}], 'resourceAppId': '00000002-0000-0000-c000-000000000000'}]}"
-
+```
 **在以上的脚本中，必须注意以下几点：**
 1)  appObjectID 的值获取的不是注册应用的Application Id，而是注册应用的Object ID
 2)  发送PATCH请求的终结点需要修改为中国区Azure的终结点。参考开发说明文档：[https://docs.azure.cn/zh-cn/articles/guidance/developerdifferences](https://docs.azure.cn/zh-cn/articles/guidance/developerdifferences)

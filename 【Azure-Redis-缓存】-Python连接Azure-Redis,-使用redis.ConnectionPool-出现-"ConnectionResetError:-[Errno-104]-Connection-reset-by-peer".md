@@ -71,8 +71,7 @@ clist = conn_pool.client_list() for c in clist: print(c)
 PS: 添加黄色高亮部分即可。
 
 ## 整体演示动画如下：
-![image.png](https://upload-images.jianshu.io/upload_images/26015776-ce0a6b433962fc0c.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
-
+![python connect redis by pool.gif](https://upload-images.jianshu.io/upload_images/26015776-67ef309495d26ea2.gif?imageMogr2/auto-orient/strip)
 
 *[END]*
 

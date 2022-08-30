@@ -24,13 +24,13 @@
 
 *   To make these changes you will supply values for these fields in the REST API call:
 
-    ```
+```
 properties.publisherEmail  
 properties.publisherName  
 properties.notificationSenderEmail
-    ```
+```
 
-    Examples in the docs: [https://docs.microsoft.com/en-us/rest/api/apimanagement/2019-01-01/apimanagementservice/createorupdate#examples](https://docs.microsoft.com/en-us/rest/api/apimanagement/2019-01-01/apimanagementservice/createorupdate#examples) 
+Examples in the docs: [https://docs.microsoft.com/en-us/rest/api/apimanagement/2019-01-01/apimanagementservice/createorupdate#examples](https://docs.microsoft.com/en-us/rest/api/apimanagement/2019-01-01/apimanagementservice/createorupdate#examples) 
 
 **PS: *China Azure Azure Management Endpoint is [https://management.chinacloudapi.cn](https://management.chinacloudapi.cn/)***
 

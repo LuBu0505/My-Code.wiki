@@ -2,9 +2,11 @@
 
 在Azure Cloud Service的实例中，收集到各种 Error Event 内容，本文针对所收集的三种Event进行解析。
 
-|  1: This operation is not supported on this filesystem. (0x89000020)  | 
-|  2: Perflib 1010 D:\Windows\System32\winspool.drv | 
-|  3: 1008 D:\Windows\System32\bitsperf.dll | 
+|  1: This operation is not supported on this filesystem. (0x89000020)  
+
+|  2: Perflib 1010 D:\Windows\System32\winspool.drv 
+
+|  3: 1008 D:\Windows\System32\bitsperf.dll 
 
 
 # 问题解答

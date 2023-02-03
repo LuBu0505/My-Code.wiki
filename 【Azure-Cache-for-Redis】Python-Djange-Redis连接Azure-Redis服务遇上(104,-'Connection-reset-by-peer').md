@@ -13,8 +13,6 @@
 }
 ```
 
-[![复制代码](https://upload-images.jianshu.io/upload_images/26015776-46128328f1b0a01b.gif?imageMogr2/auto-orient/strip)](javascript:void(0); "复制代码") 
-
 但是当部署到AKS中后，发现一直报错 [ERROR][testdjangeredis.py:109]Error while reading from xxxxxxxxx.redis.cache.chinacloudapi.cn:6380 : (104, 'Connection reset by peer')
 ![image](https://upload-images.jianshu.io/upload_images/26015776-4d0c810ca0b8f3ab.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 

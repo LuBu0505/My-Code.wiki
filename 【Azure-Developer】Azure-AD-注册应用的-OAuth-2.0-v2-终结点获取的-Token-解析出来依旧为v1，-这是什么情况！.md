@@ -2,25 +2,11 @@
 
 使用 Azure AD 注册应用 Oauth2 v2.0的终结点(OAuth 2.0 token endpoint (v2)：[ https://login.partner.microsoftonline.cn/<your tenant id>/oauth2/v2.0/token](https://login.partner.microsoftonline.cn/%3Cyour%20tenant%20id%3E/oauth2/v2.0/token) ) 获取Token，解析出来依旧为v1.0，如何解决呢？
 
-| 
+**请求Method：** **POST**
 
-**请求Method：**
+**请求URL**: https://login.partner.microsoftonline.cn/<your tenant id>/oauth2/v2.0/token
 
- | 
-
-**POST**
-
- |
-| 
-
-**请求URL**: 
-
- | 
-
-https://login.partner.microsoftonline.cn/<your tenant id>/oauth2/v2.0/token
-
- |
-| **请求的Body**： | 
+ **请求的Body**： 
 
 tenant:<your tenant id>
 client_id:AAD注册应用的Application ID
@@ -28,8 +14,7 @@ scope:api://<AAD注册应用的 Expose an API -- Application ID URI>/.default
 grant_type:client_credentials
 client_secret:<密码>
 
- |
-| **执行后的结果为:** | 
+**执行后的结果为:** 
 
 {
 
@@ -42,8 +27,6 @@ client_secret:<密码>
     "access_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIs... ...4ei78w"
 
 }
-
- |
 
 ** Postman执行截图：**
 ![image.png](https://upload-images.jianshu.io/upload_images/26015776-946cb5e4ab0fdec8.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)

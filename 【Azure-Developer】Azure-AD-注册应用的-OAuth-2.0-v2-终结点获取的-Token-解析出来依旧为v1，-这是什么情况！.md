@@ -9,10 +9,15 @@
  **请求的Body**： 
 
 tenant:<your tenant id>
+
 client_id:AAD注册应用的Application ID
+
 scope:api://<AAD注册应用的 Expose an API -- Application ID URI>/.default
+
 grant_type:client_credentials
+
 client_secret:<密码>
+
 
 **执行后的结果为:** 
 

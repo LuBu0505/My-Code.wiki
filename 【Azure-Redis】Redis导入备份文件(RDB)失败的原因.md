@@ -17,6 +17,7 @@
 > Exported backups from newer versions of Redis (for example, Redis 6.0) can't be imported into older versions of Redis (for example, Redis 4.0)
 > 
 > 从较新版本的 Redis （例如 Redis 6.0） 导出的备份无法导入到较旧版本的 Redis （例如 Redis 4.0）
+
 ![image.png](https://upload-images.jianshu.io/upload_images/26015776-63498606bd332107.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 

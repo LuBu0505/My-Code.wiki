@@ -1,7 +1,7 @@
 # 问题描述
 
 查看Service Bus的Java示例代码，发现使用Spring Cloud Integration，配置 Application.yaml 可以连接到两个Service Bus。 但代码中没有使用Connection String 属性配置服务连接。
-[https://img2023.cnblogs.com/blog/2127802/202309/2127802-20230903161454288-196548009.png](https://img2023.cnblogs.com/blog/2127802/202309/2127802-20230903161454288-196548009.png)
+![https://img2023.cnblogs.com/blog/2127802/202309/2127802-20230903161454288-196548009.png](https://img2023.cnblogs.com/blog/2127802/202309/2127802-20230903161454288-196548009.png)
 
 
 那么，是否可以直接在此添加 connection-string配置后，不用修改代码就可以连接到Service Bus服务呢？
@@ -13,7 +13,7 @@
 1） 自定义 CustomizedServiceBusProperties 对象，结构化 应用的属性配置
 
 2） 在 MultipleAzureServiceBusNamespacesConfiguration  中读取配置，并调用 com.azure.spring.messaging.servicebus.core.DefaultServiceBusNamespaceProcessorFactory 构造函数
-[https://img2023.cnblogs.com/blog/2127802/202309/2127802-20230903165256348-1153287080.png](https://img2023.cnblogs.com/blog/2127802/202309/2127802-20230903165256348-1153287080.png)
+![https://img2023.cnblogs.com/blog/2127802/202309/2127802-20230903165256348-1153287080.png](https://img2023.cnblogs.com/blog/2127802/202309/2127802-20230903165256348-1153287080.png)
 
 接下来，就需要查看com.azure.spring.messaging.servicebus.core.DefaultServiceBusNamespaceProcessorFactory的构造函数是否可以使用connction string属性初始化 Service Bus Processor对象。
 

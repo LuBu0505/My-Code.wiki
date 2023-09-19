@@ -9,6 +9,7 @@
 > 大多数情况下，这些池也设置为在其作业完成后自动删除。
 
 虽然在自动池的文档中包含了示例，但是示例中的创建的Task需要一个 myprogram2.exe 应用，并且设置的 cloudServiceConfiguration 属性值已经不在可用。 所以，为了简化在中国区的Batch Account服务上实现自动池进行了本次实验。
+![image.png](https://upload-images.jianshu.io/upload_images/26015776-04cbcad4cd4bcaee.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 
 # 问题解答
@@ -50,8 +51,7 @@ account.region.batch.azure.com/jobs?api-version=2023-05-01.17.0
 ```
 
 4）此处，获取Authorization的方式为从Azure门户上(F12 --> Network Trace )抓取Batch Task页面的Token
-[图片上传失败...(image-e42bc5-1695043600745)]
-
+![image.png](https://upload-images.jianshu.io/upload_images/26015776-5623c58009ec9ef0.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 完成以上4步后，即可通过Postman或其他REST API工具发送POST请求。
 
@@ -134,7 +134,8 @@ Content-Type: application/json; odata=minimalmetadata
 Authorization: Bearer Token 
 
 # 示例Demo：
-[图片上传失败...(image-b52c2b-1695043642440)]
+![batchtestautopool.gif](https://upload-images.jianshu.io/upload_images/26015776-1be466fc716dc9c5.gif?imageMogr2/auto-orient/strip)
+
 
 
 ## 参考资料

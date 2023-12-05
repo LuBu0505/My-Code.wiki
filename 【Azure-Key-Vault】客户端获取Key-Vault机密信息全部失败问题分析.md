@@ -33,6 +33,7 @@ java.nio.channels.ClosedChannelException
 # 问题排查
 
 第一：进入Azure Key Vault门户页面，查看Key Vault的Secret信息是否能正常显示，以及从门户上是否可以正常获取到信息 
+![image.png](https://upload-images.jianshu.io/upload_images/26015776-943e37d84415b6a1.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 
 第二：使用nslookup 或者 curl来测试Key Vault是否能正常在客户端解析
@@ -40,7 +41,8 @@ java.nio.channels.ClosedChannelException
 测试DNS解析，以及测试TCP连接：
 
 curl -v https://xxxxxxxxxxxx.vault.azure.cn
- 
+ ![image.png](https://upload-images.jianshu.io/upload_images/26015776-4cc57107e35a5a30.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 
 第三：抓取客户端的网络包，从网络包中检查是否是 TLS Version的问题引起。
 
@@ -50,10 +52,12 @@ tcpdump -i any host <key vault ip address> and tcp port 443 -n -v -s 0 -w /tmp/k
 
 
 在网络包中，可以查看出是否是否正确的TLS Version，但Azure Key Vault 要求使用TLS 1.2 . (Preparing for TLS 1.2 in Microsoft Azure  : [https://azure.microsoft.com/en-us/updates/azuretls12/](https://azure.microsoft.com/en-us/updates/azuretls12/))
- 
+ ![image.png](https://upload-images.jianshu.io/upload_images/26015776-4117708f0dedc739.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 
 第四：查看客户端环境中是否有防火墙限制,可以查看是否有 Denied or  Threat 记录
- 
+ ![image.png](https://upload-images.jianshu.io/upload_images/26015776-d6dd9432a5b5b7be.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 根据以上四步，基本可以定位出 **Connection closed while SSL/TLS handshake was in progress** 问题。 
 
 
